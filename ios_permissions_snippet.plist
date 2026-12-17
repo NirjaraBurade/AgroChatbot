@@ -1,0 +1,17 @@
+<!-- In keys ko apni ios/Runner/Info.plist ke <dict> ke andar add karein -->
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>OpenWeatherMap se mausam aur baarish ka forecast nikalne ke liye location chahiye.</string>
+
+<key>NSCameraUsageDescription</key>
+<string>Fasal ke patte ki photo lekar bimari aur pesticide batane ke liye camera chahiye.</string>
+
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Gallery se fasal ki photo chunne ke liye permission chahiye.</string>
+
+<!-- Local HTTP ESP32 / FastAPI testing ke liye -->
+<key>NSAppTransportSecurity</key>
+<dict>
+  <key>NSAllowsArbitraryLoads</key>
+  <true/>
+</dict>

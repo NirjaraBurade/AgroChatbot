@@ -1,0 +1,31 @@
+name: kisan_ai_chatbot
+description: Offline-First Agriculture AI Chatbot with DHT11 Sensor, Mathematical Weather Formulas, OpenWeatherMap Caching, and ML Disease Detection.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  connectivity_plus: ^6.1.0
+  geolocator: ^13.0.1
+  image_picker: ^1.1.2
+  image: ^4.3.0
+  flutter_markdown: ^0.7.4
+  #tflite_flutter: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/pesticide_db.json
+    - assets/models/
